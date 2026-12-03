@@ -1,0 +1,15 @@
+TripleTrail Enterprise
+Copyright (c) Matdata. All rights reserved.
+
+The binaries published in this repository (the TripleTrail Enterprise edition)
+are proprietary. They are not licensed under the Apache License 2.0 that covers
+the open core of TripleTrail (https://github.com/Matdata-eu/tripletrail).
+
+Binaries of the TripleTrail Enterprise edition are licensed to customers under
+the TripleTrail Enterprise licence agreement.
+
+[PLACEHOLDER: the text of the TripleTrail Enterprise licence agreement is not
+published yet. Until it is, write to info@matdata.eu for the terms.]
+
+The open-source components built into these binaries remain under their own
+licences, listed in NOTICE and THIRD_PARTY_LICENSES.md in each archive.
